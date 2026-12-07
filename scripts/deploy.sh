@@ -41,6 +41,8 @@ rsync -avz --delete \
   --exclude ".playwright-cli/" \
   --exclude "CLAUDE.md" \
   --exclude "README.md" \
+  --exclude "AGENTS.md" \
+  --exclude "docs/" \
   --exclude ".gitignore" \
   --exclude ".DS_Store" \
   --exclude "scripts/" \
